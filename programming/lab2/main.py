@@ -2,6 +2,7 @@
 
 
 # задание 1
+
 file1 = 'text.txt'
 try:
     with open(file1,'r') as file:
